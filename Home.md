@@ -17,14 +17,15 @@ Welcome to the misskey4j wiki!
 ▼original json取得に対応 https://github.com/uakihir0/misskey4j/pull/8 pr_store_original_json
 pick f06dd6c Provides raw json in Response
 
-▼Emoji の修正
+▼Emoji の修正 https://github.com/uakihir0/misskey4j/pull/9 pr_update_emoji_parser
 pick 7b67600 Parse emojis in "name:url" format         ▼name:url 形式の emoji に対応(EmojisDeserializer)
 pick 1fd6ede Parse reactionEmojis for remote emojis    ▼reactionEmojisのパース対応(Note)
+
+
 
 ▼Note にいくつかのプロパティを追加
 pick cb468e4 Add url and uri to Note (it seems to be remote users only) ▼Note.url と Note.uri のパースに対応
 pick 7bfda0f Add localOnly to Note                                      ▼Note.localOnly のパースに対応
-
 
 ▼@Nullable 追加
 pick 85467c6 Add @Nullable to Instance, Note, Notification, Poll, User
