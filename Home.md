@@ -19,35 +19,36 @@ pick f06dd6c Provides raw json in Response
 pick 7b67600 Parse emojis in "name:url" format         ▼name:url 形式の emoji に対応(EmojisDeserializer)
 pick 1fd6ede Parse reactionEmojis for remote emojis    ▼reactionEmojisのパース対応(Note)
 pick 1ed8a5d Add width, height to Emoji for calckey.jp
-pick 9d21e36 Fix NPE of Emoji.aliases
 
 ▼Note にいくつかのプロパティを追加
-pick f8edc1f Add url and uri to Note (it seems to be remote users only) ▼Note.url と Note.uri のパースに対応
-pick 2c97a45 Add localOnly to Note                                      ▼Note.localOnly のパースに対応
-
-▼API notes/reactions に対応：リアクションしたノート一覧の取得
-pick ad3c2f3 Add `notes/reactions`
-
-▼API users/reactions に対応：ユーザーが付けたリアクション一覧の取得
-pick c7e4325 Add `users/reactions`
-
-▼API notes/renotes に対応：リノート一覧の取得
-pick 1e3f3b6 Add `notes/renotes` (Request and Response are existed, just a method is missing)
+pick 8386679 Add url and uri to Note (it seems to be remote users only) ▼Note.url と Note.uri のパースに対応
+pick 8e975fa Add localOnly to Note                                      ▼Note.localOnly のパースに対応
 
 ▼@Nullable 追加
-pick a23f9c0 Add @Nullable to Instance, Note, Notification, Poll, User
+pick cb5ff24 Add @Nullable to Instance, Note, Notification, Poll, User
+pick f59010f Fix NPE of Emoji.aliases
+
+▼API notes/reactions に対応：リアクションしたノート一覧の取得
+pick a5f290d Add `notes/reactions`
+
+▼API users/reactions に対応：ユーザーが付けたリアクション一覧の取得
+pick 34249d5 Add `users/reactions`
+
+▼API notes/renotes に対応：リノート一覧の取得
+pick f4fc2e3 Add `notes/renotes` (Request and Response are existed, just a method is missing)
 
 ▼Notification のプロパティ追加
-pick 382dc89 Add some properties to Notification
+pick 69b1df0 Add some properties to Notification
 
 ▼API users/recommendation に対応：おすすめユーザーAPI追加(サーバエラーになるが)
-pick 0bc76cb Add `users/recommendation`
+pick a5067ad Add `users/recommendation`
 
 ▼チャンネル関連API追加
-pick 068d778 Add `channels/followed`
-pick 4db2283 Add `channels/timeline`
-pick 27edc2d Add `channels/owned`
-pick c55bb50 Add `channels/show`
-pick 2006e43 Add channelId to `notes/create`
-pick 3b11e53 Add `channels/my-favorites`
+pick d80c3bf Add `channels/followed`
+pick f0a209d Add `channels/timeline`
+pick d91cc06 Add `channels/owned`
+pick af83f28 Add `channels/show`
+pick ea4af06 Add channelId to `notes/create`
+pick 648146d Add `channels/my-favorites`
+
 ```
