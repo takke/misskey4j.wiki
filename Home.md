@@ -26,6 +26,8 @@ pick cb468e4 Add url and uri to Note (it seems to be remote users only) ▼Note.
 pick 7bfda0f Add localOnly to Note                                      ▼Note.localOnly のパースに対応
 
 
+---- ここまでPR済み。下記は上記のPRが必要なのでマージされてからPRする ----
+
 
 ▼@Nullable 追加
 pick 85467c6 Add @Nullable to Instance, Note, Notification, Poll, User
