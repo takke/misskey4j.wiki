@@ -12,7 +12,7 @@ Welcome to the misskey4j wiki!
 
 - 各コミットの概要を再確認する
 ```
-▼original json取得に対応
+▼original json取得に対応 https://github.com/uakihir0/misskey4j/pull/8 pr_store_original_json
 pick f06dd6c Provides raw json in Response
 
 ▼Emoji の修正
