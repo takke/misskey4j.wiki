@@ -54,20 +54,22 @@ pick cb468e4 Add url and uri to Note (it seems to be remote users only) ▼Note.
 pick 7bfda0f Add localOnly to Note                                      ▼Note.localOnly のパースに対応
 
 
----- ここまでPR済み。下記は上記のPRが必要なのでマージされてからPRする(2023/5/31 ----
+---- ここまでPR済み。下記は上記のPRが必要なのでマージされてからPRする(2023/5/31) => マージされた(6/11) ----
 
-▼@Nullable 追加
+▼@Nullable 追加 https://github.com/uakihir0/misskey4j/pull/11
 pick 08066f3 Add @Nullable to Instance, Note, Notification, Poll, User
 pick 11cba8f Fix NPE of Emoji.aliases
 
-▼Emoji に width, height を追加
+▼Emoji に width, height を追加 https://github.com/uakihir0/misskey4j/pull/12
 pick aff8438 Add width, height to Emoji for calckey.jp
 
-▼API notes/reactions に対応：リアクションしたノート一覧の取得
+▼API notes/reactions に対応：リアクションしたノート一覧の取得 https://github.com/uakihir0/misskey4j/pull/13
 pick c3404db Add `notes/reactions`
 
-▼API users/reactions に対応：ユーザーが付けたリアクション一覧の取得
+▼API users/reactions に対応：ユーザーが付けたリアクション一覧の取得 https://github.com/uakihir0/misskey4j/pull/13
 pick c64b984 Add `users/reactions`
+---- ここまでPR済み(2023/6/11) ----
+
 
 ▼API notes/renotes に対応：リノート一覧の取得
 pick 13202dd Add `notes/renotes` (Request and Response are existed, just a method is missing)
