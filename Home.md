@@ -68,7 +68,8 @@ pick c3404db Add `notes/reactions`
 
 ▼API users/reactions に対応：ユーザーが付けたリアクション一覧の取得 https://github.com/uakihir0/misskey4j/pull/13
 pick c64b984 Add `users/reactions`
----- ここまでPR済み(2023/6/11) ----
+
+---- ここまでPR済み。下記は上記のPRが必要なのでマージされてからPRする(2023/6/11) ----
 
 
 ▼API notes/renotes に対応：リノート一覧の取得
