@@ -8,34 +8,41 @@ Welcome to the misskey4j wiki!
 - old_master_20230531: 2023/5/31 時点の master ブランチ(ZonePane開発で随時コミットしていたブランチ。大幅に rebase して for_zonepane に移行した)
 
 
-# 作業まとめ
+# 作業メモ
 
+## 上流と同期する(upstream_masterブランチ)
 ```
-- 上流と同期する(upstream_masterブランチ)
 $ git fetch upstream master
 $ git switch upstream_master
 $ git merge upstream/master
 $ git push
+```
 
-
-- 上流にrebaseする(for_zonepaneブランチ)
+## 上流にrebaseする(for_zonepaneブランチ)
+```
 $ git switch for_zonepane
 $ git rebase upstream/master
+```
 
 
-** PRを送る
+## PRを送る
 
 - PR用ブランチを作る
+```
 $ git switch -c pr_nullable
+```
 
 - PRしたいコミットだけを抽出する
+```
 $ git rebase -i upstream/master
+```
 
 - PR用ブランチをpushする
+```
 $ git push --set-upstream origin pr_nullable
+```
 
 - PRを作成する
-```
 
 
 # 各コミットの概要
