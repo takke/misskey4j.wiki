@@ -66,41 +66,48 @@ pick 7bfda0f Add localOnly to Note                                      ▼Note.
 ▼@Nullable 追加 https://github.com/uakihir0/misskey4j/pull/11
 pick 08066f3 Add @Nullable to Instance, Note, Notification, Poll, User
 pick 11cba8f Fix NPE of Emoji.aliases
+pick 8976320 change nullable annotation to jsr305.
+pick 0108738 add missing import.
+pick 5518352 Add @Nullable to Instance.faviconUrl
+pick 9e91fe8 Add @Nullable to User.emojis
 
 ▼Emoji に width, height を追加 https://github.com/uakihir0/misskey4j/pull/12
-pick aff8438 Add width, height to Emoji for calckey.jp
+pick 6a169b5 Add width, height to Emoji for calckey.jp
 
 ▼API notes/reactions に対応：リアクションしたノート一覧の取得 https://github.com/uakihir0/misskey4j/pull/13
-pick c3404db Add `notes/reactions`
+pick 7bd26ab Add `notes/reactions`
 
 ▼API users/reactions に対応：ユーザーが付けたリアクション一覧の取得 https://github.com/uakihir0/misskey4j/pull/13
-pick c64b984 Add `users/reactions`
+pick e909d7d Add `users/reactions`
 
 ---- ここまでPR済み。下記は上記のPRが必要なのでマージされてからPRする(2023/6/11) ----
 
 
 ▼API notes/renotes に対応：リノート一覧の取得
-pick 13202dd Add `notes/renotes` (Request and Response are existed, just a method is missing)
+pick a567152 Add `notes/renotes` (Request and Response are existed, just a method is missing)
 
 ▼Notification のプロパティ追加
-pick 5734df8 Add some properties to Notification
+pick 1b8c7c8 Add some properties to Notification
 
 ▼API users/recommendation に対応：おすすめユーザーAPI追加(サーバエラーになるが)
-pick 01ae43c Add `users/recommendation`
+pick bdcae10 Add `users/recommendation`
 
 ▼チャンネル関連API追加
-pick e9f239e Add `channels/followed`
-pick 293581f Add `channels/timeline`
-pick fb4b558 Add `channels/owned`
-pick eede159 Add `channels/show`
-pick dd95c59 Add channelId to `notes/create`
-pick 81e2c9b Add `channels/my-favorites`
+pick 648b94c Add `channels/followed`
+pick 8186223 Add `channels/timeline`
+pick eff7e44 Add `channels/owned`
+pick a9e5352 Add `channels/show`
+pick 6bd9612 Add channelId to `notes/create`
+pick ed6657f use jsr305 annotations: NotesCreateRequest
+pick 2cb6c69 Add `channels/my-favorites`
+pick b4abcb3 use jsr305 annotations: Channel
 
 ▼リスト関連API追加
-pick 57be9a5 Add `users/lists/push`
-pick e4a85b9 Add `users/lists/pull`
-pick de9b574 Add `notes/replies`
-pick bc3f2ea Add `ap/show`
-pick e10fc16 Add `users/lists/create`, `users/lists/update`
-pick 504d886 Add `users/lists/delete`
+pick 0c11f46 Add `users/lists/push`
+pick d2ba7a4 Add `users/lists/pull`
+pick 67a1dfe Add `notes/replies`
+pick 0e8be67 Add `ap/show`
+pick 5f379b0 Add `users/lists/create`, `users/lists/update`
+pick 8ee670c Add `users/lists/delete`
+pick ac41f07 use jsr305 annotations: ListsResource, ListsResourceImpl
 ```
