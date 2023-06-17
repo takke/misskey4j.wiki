@@ -62,29 +62,29 @@ pick b0800ac Add `notes/renotes` (Request and Response are existed, just a metho
 
 
 ▼Notification のプロパティ追加
-pick 22cd747 Add some properties to Notification
+pick 4e7a79b Add some properties to Notification
 
 ▼API users/recommendation に対応：おすすめユーザーAPI追加(サーバエラーになるが)
-pick 55644a9 Add `users/recommendation`
+pick 5e9432b Add `users/recommendation`
 
 ▼チャンネル関連API追加
-pick 97eb8c6 Add `channels/followed`
-pick cbaf0a8 Add `channels/timeline`
-pick d056fb2 Add `channels/owned`
-pick 024c570 Add `channels/show`
-pick 3b92165 Add channelId to `notes/create`
-pick cc58f60 use jsr305 annotations: NotesCreateRequest
-pick a6063fc Add `channels/my-favorites`
-pick 609c940 use jsr305 annotations: Channel
+pick 9b7440a Add `channels/followed`
+pick 7d12871 Add `channels/timeline`
+pick bfbfad5 Add `channels/owned`
+pick 0a2e5cf Add `channels/show`
+pick 0ae1cab Add channelId to `notes/create`
+pick 40a1575 use jsr305 annotations: NotesCreateRequest
+pick 9416f1b Add `channels/my-favorites`
+pick 3f5b876 use jsr305 annotations: Channel
 
 ▼リスト関連API追加
-pick f1f8814 Add `users/lists/push`
-pick 9e36a0d Add `users/lists/pull`
-pick 76569d2 Add `notes/replies`
-pick 1b525d7 Add `ap/show`
-pick 93643fc Add `users/lists/create`, `users/lists/update`
-pick 99cce1d Add `users/lists/delete`
-pick 312c481 use jsr305 annotations: ListsResource, ListsResourceImpl
+pick 3f76c35 Add `users/lists/push`
+pick 238e8b2 Add `users/lists/pull`
+pick eef312e Add `notes/replies`
+pick 215c60a Add `ap/show`
+pick 13424a0 Add `users/lists/create`, `users/lists/update`
+pick a1171ab Add `users/lists/delete`
+pick 39556d5 use jsr305 annotations: ListsResource, ListsResourceImpl
 ```
 
 - [マージ済みのPR](マージ済みのPR)
