@@ -61,14 +61,10 @@ pick b0800ac Add `notes/renotes` (Request and Response are existed, just a metho
 ▼Notification のプロパティ追加 https://github.com/uakihir0/misskey4j/pull/15
 pick 4e7a79b Add some properties to Notification
 
----- ここまでPR済み。(6/17) ----
-
-
-
-▼API users/recommendation に対応：おすすめユーザーAPI追加(サーバエラーになるが)
+▼API users/recommendation に対応：おすすめユーザーAPI追加(サーバエラーになるが) https://github.com/uakihir0/misskey4j/pull/16
 pick 5e9432b Add `users/recommendation`
 
-▼チャンネル関連API追加
+▼チャンネル関連API追加 https://github.com/uakihir0/misskey4j/pull/17
 pick 9b7440a Add `channels/followed`
 pick 7d12871 Add `channels/timeline`
 pick bfbfad5 Add `channels/owned`
@@ -78,14 +74,20 @@ pick 40a1575 use jsr305 annotations: NotesCreateRequest
 pick 9416f1b Add `channels/my-favorites`
 pick 3f5b876 use jsr305 annotations: Channel
 
-▼リスト関連API追加
+▼リスト関連API追加 https://github.com/uakihir0/misskey4j/pull/18
 pick 3f76c35 Add `users/lists/push`
 pick 238e8b2 Add `users/lists/pull`
-pick eef312e Add `notes/replies`
+pick f0d15f6 Add `users/lists/create`, `users/lists/update`
+pick 6258633 Add `users/lists/delete`
+pick e8ef616 use jsr305 annotations: ListsResource, ListsResourceImpl
+
+---- ここまでPR済み。下記は上記のPRが必要なのでマージされてからPRする(6/17) ----
+
+▼API `notes/replies` に対応
+pick 28bd560 Add `notes/replies`
+
+▼API `ap/show` に対応
 pick 215c60a Add `ap/show`
-pick 13424a0 Add `users/lists/create`, `users/lists/update`
-pick a1171ab Add `users/lists/delete`
-pick 39556d5 use jsr305 annotations: ListsResource, ListsResourceImpl
 ```
 
 - [マージ済みのPR](マージ済みのPR)
