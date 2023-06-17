@@ -80,34 +80,34 @@ pick 7bd26ab Add `notes/reactions`
 ▼API users/reactions に対応：ユーザーが付けたリアクション一覧の取得 https://github.com/uakihir0/misskey4j/pull/13
 pick e909d7d Add `users/reactions`
 
----- ここまでPR済み。下記は上記のPRが必要なのでマージされてからPRする(2023/6/11) ----
+---- ここまでPR済み。下記は上記のPRが必要なのでマージされてからPRする(2023/6/11) => マージされた(6/17) ----
 
 
 ▼API notes/renotes に対応：リノート一覧の取得
-pick a567152 Add `notes/renotes` (Request and Response are existed, just a method is missing)
+pick b0800ac Add `notes/renotes` (Request and Response are existed, just a method is missing)
 
 ▼Notification のプロパティ追加
-pick 1b8c7c8 Add some properties to Notification
+pick 22cd747 Add some properties to Notification
 
 ▼API users/recommendation に対応：おすすめユーザーAPI追加(サーバエラーになるが)
-pick bdcae10 Add `users/recommendation`
+pick 55644a9 Add `users/recommendation`
 
 ▼チャンネル関連API追加
-pick 648b94c Add `channels/followed`
-pick 8186223 Add `channels/timeline`
-pick eff7e44 Add `channels/owned`
-pick a9e5352 Add `channels/show`
-pick 6bd9612 Add channelId to `notes/create`
-pick ed6657f use jsr305 annotations: NotesCreateRequest
-pick 2cb6c69 Add `channels/my-favorites`
-pick b4abcb3 use jsr305 annotations: Channel
+pick 97eb8c6 Add `channels/followed`
+pick cbaf0a8 Add `channels/timeline`
+pick d056fb2 Add `channels/owned`
+pick 024c570 Add `channels/show`
+pick 3b92165 Add channelId to `notes/create`
+pick cc58f60 use jsr305 annotations: NotesCreateRequest
+pick a6063fc Add `channels/my-favorites`
+pick 609c940 use jsr305 annotations: Channel
 
 ▼リスト関連API追加
-pick 0c11f46 Add `users/lists/push`
-pick d2ba7a4 Add `users/lists/pull`
-pick 67a1dfe Add `notes/replies`
-pick 0e8be67 Add `ap/show`
-pick 5f379b0 Add `users/lists/create`, `users/lists/update`
-pick 8ee670c Add `users/lists/delete`
-pick ac41f07 use jsr305 annotations: ListsResource, ListsResourceImpl
+pick f1f8814 Add `users/lists/push`
+pick 9e36a0d Add `users/lists/pull`
+pick 76569d2 Add `notes/replies`
+pick 1b525d7 Add `ap/show`
+pick 93643fc Add `users/lists/create`, `users/lists/update`
+pick 99cce1d Add `users/lists/delete`
+pick 312c481 use jsr305 annotations: ListsResource, ListsResourceImpl
 ```
