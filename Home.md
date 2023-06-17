@@ -58,11 +58,12 @@ pick e909d7d Add `users/reactions`
 ▼API notes/renotes に対応：リノート一覧の取得 https://github.com/uakihir0/misskey4j/pull/14
 pick b0800ac Add `notes/renotes` (Request and Response are existed, just a method is missing)
 
+▼Notification のプロパティ追加 https://github.com/uakihir0/misskey4j/pull/15
+pick 4e7a79b Add some properties to Notification
+
 ---- ここまでPR済み。(6/17) ----
 
 
-▼Notification のプロパティ追加
-pick 4e7a79b Add some properties to Notification
 
 ▼API users/recommendation に対応：おすすめユーザーAPI追加(サーバエラーになるが)
 pick 5e9432b Add `users/recommendation`
