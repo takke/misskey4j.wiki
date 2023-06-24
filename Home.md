@@ -64,7 +64,7 @@ pick e8ef616 use jsr305 annotations: ListsResource, ListsResourceImpl
 ▼API `notes/replies` に対応 https://github.com/uakihir0/misskey4j/pull/19
 pick 16010ae Add `notes/replies`
 
-▼API `ap/show` に対応
+▼API `ap/show` に対応 https://github.com/uakihir0/misskey4j/pull/20
 pick aabc250 Add `ap/show`
 
 ▼API `users/search-by-username-and-host` に対応
