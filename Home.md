@@ -67,7 +67,7 @@ pick 16010ae Add `notes/replies`
 ▼API `ap/show` に対応 https://github.com/uakihir0/misskey4j/pull/20
 pick aabc250 Add `ap/show`
 
-▼API `users/search-by-username-and-host` に対応
+▼API `users/search-by-username-and-host` に対応 https://github.com/uakihir0/misskey4j/pull/21
 pick 07d6ef6 Add `users/search-by-username-and-host`
 
 ▼`Note` にチャンネル関連プロパティを追加
