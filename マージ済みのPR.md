@@ -27,4 +27,29 @@ pick 6a169b5 Add width, height to Emoji for calckey.jp
 ▼API notes/reactions に対応：リアクションしたノート一覧の取得 https://github.com/uakihir0/misskey4j/pull/13
 pick 7bd26ab Add `notes/reactions`
 
+▼API users/reactions に対応：ユーザーが付けたリアクション一覧の取得 https://github.com/uakihir0/misskey4j/pull/13
+pick e909d7d Add `users/reactions`
+
+---- ここまでPR済み。下記は上記のPRが必要なのでマージされてからPRする(2023/6/11) => マージされた(6/17) ----
+
+
+#▼API notes/renotes に対応：リノート一覧の取得 https://github.com/uakihir0/misskey4j/pull/14
+pick b0800ac Add `notes/renotes` (Request and Response are existed, just a method is missing)
+
+#▼Notification のプロパティ追加 https://github.com/uakihir0/misskey4j/pull/15
+pick 4e7a79b Add some properties to Notification
+
+#▼チャンネル関連API追加 https://github.com/uakihir0/misskey4j/pull/17
+pick 9b7440a Add `channels/followed`
+pick 7d12871 Add `channels/timeline`
+pick bfbfad5 Add `channels/owned`
+pick 0a2e5cf Add `channels/show`
+pick 0ae1cab Add channelId to `notes/create`
+pick 40a1575 use jsr305 annotations: NotesCreateRequest
+pick 9416f1b Add `channels/my-favorites`
+pick 3f5b876 use jsr305 annotations: Channel
+
+---- ここまでPR(6/17) マージ済み(6/24) ----
+
+
 ```
