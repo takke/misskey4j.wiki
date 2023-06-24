@@ -62,10 +62,16 @@ pick e8ef616 use jsr305 annotations: ListsResource, ListsResourceImpl
 ---- ここまでPR済み。下記は上記のPRが必要なのでマージされてからPRする(6/17) ----
 
 ▼API `notes/replies` に対応
-pick 28bd560 Add `notes/replies`
+pick 16010ae Add `notes/replies`
 
 ▼API `ap/show` に対応
-pick 215c60a Add `ap/show`
+pick aabc250 Add `ap/show`
+
+▼API `users/search-by-username-and-host` に対応
+pick 07d6ef6 Add `users/search-by-username-and-host`
+
+▼`Note` にチャンネル関連プロパティを追加
+pick 1e9f6bf Add `Note.channelId` and `Note.channel`
 ```
 
 - [マージ済みのPR](マージ済みのPR)
