@@ -61,7 +61,7 @@ pick e8ef616 use jsr305 annotations: ListsResource, ListsResourceImpl
 
 ---- ここまでPR済み。下記は上記のPRが必要なのでマージされてからPRする(6/17) ----
 
-▼API `notes/replies` に対応
+▼API `notes/replies` に対応 https://github.com/uakihir0/misskey4j/pull/19
 pick 16010ae Add `notes/replies`
 
 ▼API `ap/show` に対応
